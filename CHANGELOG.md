@@ -12,6 +12,12 @@ All notable changes to `ft-labkit` are recorded here. The format follows
   when it exits 0. It used to pass for a launcher script whose interpreter had been
   removed, and to fail only when a run started. `--version` is not used: ms-swift's
   launcher has no such flag and exits 1 with a `KeyError`.
+- The project template's playbook and skill carry two more rules for checks: a one-off
+  criterion (comparing two readings, waiting for a condition) is a checker too, and gets
+  one input it must reject and one it must pass before it is trusted; a script that
+  changes things rolls back on any exception and can be re-run as it stands.
+  `docs/lessons.md` carries one entry for each of these and one more form of a check that
+  sits outside its gate: a reading taken in one command does not gate an action run in another.
 
 ### Fixed
 
