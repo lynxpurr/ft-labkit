@@ -1,7 +1,8 @@
 # Contributing
 
-Open an issue first for anything larger than a typo. The conventions an agent
-or a contributor is expected to follow are in [AGENTS.md](AGENTS.md).
+Unless you are a maintainer, open an issue first for anything larger than a typo.
+The conventions an agent or a contributor is expected to follow are in
+[AGENTS.md](AGENTS.md).
 
 Contribute only code, text and data that you are entitled to distribute under
 the Apache License, Version 2.0. Public availability of a paper or a repository

@@ -160,7 +160,8 @@ evidence.write_new_json("reports/W1/score-sft.json", records)   # 只写一次�
 
 ft-labkit 由作者与 coding agent 协作开发；[AGENTS.md](AGENTS.md) 记录了 agent 遵循的约定。
 
-比错别字大的改动，请先开 issue；见 [CONTRIBUTING.md](CONTRIBUTING.md)。在仓根运行
+除非你是维护者，比错别字大的改动请先开 issue；见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+在仓根运行
 `python -m unittest discover -s tests -t .`，必须保持全绿。
 
 ## 许可证

@@ -8,6 +8,13 @@ All notable changes to `ft-labkit` are recorded here. The format follows
 
 ### Changed
 
+- The project template's playbook carries the checker rules and its skill points new checks
+  at them: a checker is shown to go red before it is trusted, a tree walk reads only the
+  files in the git index (or clears ignored caches first), a resident non-zero reading is
+  classified on the spot, and every check in a script either stops the run on failure or is
+  labelled "record only"; self-match scans exclude their own ancestor chain. `docs/lessons.md`
+  gains four entries in section A, one per rule, and its self-match entry records one more
+  sighting.
 - `labkit doctor`: the engine check now runs `<swift_bin> sft -h` and is green only
   when it exits 0. It used to pass for a launcher script whose interpreter had been
   removed, and to fail only when a run started. `--version` is not used: ms-swift's

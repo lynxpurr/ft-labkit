@@ -175,7 +175,8 @@ an English preregistration block. Translations are welcome.
 ft-labkit is developed by its author working with coding agents; [AGENTS.md](AGENTS.md) records
 the conventions those agents follow.
 
-Open an issue first for anything larger than a typo; see [CONTRIBUTING.md](CONTRIBUTING.md).
+Unless you are a maintainer, open an issue first for anything larger than a typo; see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 From the repository root, `python -m unittest discover -s tests -t .` must stay green.
 
 ## License
